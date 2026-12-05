@@ -4,6 +4,7 @@ HTML_DIR     := $(BUILD_DIR)/html
 PORT         := 3000
 CONTENT_PORT := 3100
 IMAGE        := cc-book
+SITE_URL     := https://cc-book.github.io/cc-book
 
 .DEFAULT_GOAL := help
 
@@ -31,6 +32,14 @@ hooks:
 build:
 	uv run python generate_llms.py
 	cd $(BOOK_DIR) && uv run jupyter-book build --html
+	@# mystmd never ships book/public/: copy llms*.txt, chapter .md files, redirect stubs.
+	cp -r $(BOOK_DIR)/public/. $(HTML_DIR)/
+	@# The static export bakes its build-time origin (http://localhost:<port>) into the
+	@# sitemap and robots.txt, and drops the base URL. Point them at the live site, with
+	@# trailing slashes (GitHub Pages 301s /page to /page/).
+	sed -i -E 's|http://localhost:[0-9]+(/cc-book)?|$(SITE_URL)|g; s|(<loc>[^<]*[^/])</loc>|\1/</loc>|' $(HTML_DIR)/sitemap.xml $(HTML_DIR)/robots.txt
+	@# Link previews (LinkedIn, Slack, X) need an absolute og:image.
+	find $(HTML_DIR) -name '*.html' -exec sed -i -E 's#("(og:image|image|twitter:image)" content=")(/cc-book)?/#\1$(SITE_URL)/#g' {} +
 
 serve:
 	cd $(BOOK_DIR) && uv run jupyter-book start --port $(PORT)
