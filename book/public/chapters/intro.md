@@ -15,6 +15,8 @@ The content is structured for engineers, architects, and security practitioners 
 - **How** production systems using CNCF Confidential Containers (CoCo) are built
 - **Where** to apply it — use cases, integrations, and deployment topologies
 
+For tools, papers and projects beyond this book, see the companion list **[awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing)**.
+
 ## Prerequisites
 
 This book assumes working familiarity with the following:

@@ -13,7 +13,7 @@ Containers.
 
 For a comprehensive list of Confidential Computing resources, tools, papers, and projects:
 
-**[awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing)** — a curated list covering hardware, software, attestation services, use cases, and learning resources.
+**[awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing)** — a curated list covering hardware, operating systems, open-source software, attestation, confidential AI, security research, and cloud offerings.
 
 ---
 

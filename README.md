@@ -2,6 +2,9 @@
 
 **Read it online: https://cc-book.github.io/cc-book/**
 
+For more tools, papers and projects, see the companion list
+[awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing).
+
 A technical book on Confidential Computing, TEEs, and CNCF Confidential
 Containers, built with [Jupyter Book](https://jupyterbook.org/) (MyST) and
 published to GitHub Pages.
