@@ -4,5 +4,5 @@ set -e
 echo "Running make build to generate LLM output..."
 make build
 
-# Stage any new or modified files produced by the build
-git add -A
+# Stage only the generated LLM artifacts, not unrelated untracked files
+git add book/public
