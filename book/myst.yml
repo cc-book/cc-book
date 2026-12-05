@@ -4,6 +4,7 @@ project:
   title: Confidential Computing Deep Dive
   description: Learn confidential computing with practical guidance on trusted execution environments, remote attestation, confidential VMs, Kubernetes, and CNCF Confidential Containers.
   github: https://github.com/cc-book/cc-book
+  thumbnail: images/cover.png
   authors:
     - name: Pradipta Banerjee
       affiliations:
