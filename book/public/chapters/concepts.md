@@ -127,6 +127,10 @@ Measured Boot doesn't *block* anything, instead it **records** everything that
 runs (eg. into the TPM's PCRs). This enables **remote attestation** where a third
 party can cryptographically verify the exact software stack that booted.
 
+To see secure boot and measured boot side by side on a simulated chip, with a
+Root of Trust you can read and attack, try
+[Lab 5: Root of Trust, Secure Boot, and Measured Boot on a Simulated SoC](12_lab5_soc_root_of_trust.md).
+
 ```{figure} ../images/page_17.png
 :alt: Measured Boot
 :align: center

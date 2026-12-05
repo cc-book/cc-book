@@ -64,6 +64,8 @@ project:
           file: chapters/12_lab3_cococtl.md
         - title: "Lab 4: CoCo on a Real CVM via Peer-Pods (BYOM)"
           file: chapters/12_lab4_byom.md
+        - title: "Lab 5: Root of Trust, Secure Boot, and Measured Boot on a Simulated SoC"
+          file: chapters/12_lab5_soc_root_of_trust.md
     - title: Conclusion
       file: chapters/15_conclusion.md
     - title: Glossary
