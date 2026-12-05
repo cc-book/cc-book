@@ -94,6 +94,10 @@ Trustee (Chapter 11) implements the Reference Value Provider role as a
 component called the **Reference Value Provider Service (RVPS)**. That name is
 Trustee-specific, not an IETF term.
 
+[Lab 6](12_lab6_dice_attestation.md) plays every one of these roles on a
+simulated chip small enough to read end to end, including a hostile host
+that relays the messages.
+
 :::{note}
 **Evidence vs attestation report — terminology clarification**
 

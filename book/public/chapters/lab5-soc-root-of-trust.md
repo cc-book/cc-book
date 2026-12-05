@@ -223,10 +223,9 @@ component that the guest cannot control:
 The evil firmware in Run 3 does not have to read `measurement` at all. It can
 send a verifier any number it likes. Real hardware closes that gap by
 **signing** the measurement with a device-unique key that only the RoT can use:
-the VCEK on SEV-SNP, and the attestation key behind the quote on TDX. The next
-post in the series, [Proving What
-Runs](https://bpradipt.github.io/blogs/2026-11-19/cc-attestation), adds that
-key to the lab SoC with DICE and builds a verifier, the flow described in
+the VCEK on SEV-SNP, and the attestation key behind the quote on TDX.
+[Lab 6](12_lab6_dice_attestation.md) adds that key to the lab SoC with DICE and
+builds a verifier, the flow described in
 [Remote Attestation](05_remote_attestation.md).
 
 Production RoTs also add:

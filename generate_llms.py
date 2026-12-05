@@ -34,6 +34,7 @@ TOC = [
     ("lab3-cococtl",       CHAPTERS_DIR / "12_lab3_cococtl.md",         "Lab 3: CoCo-fy a Workload with cococtl"),
     ("lab4-byom",          CHAPTERS_DIR / "12_lab4_byom.md",            "Lab 4: CoCo on a Real CVM via Peer-Pods (BYOM)"),
     ("lab5-soc-root-of-trust", CHAPTERS_DIR / "12_lab5_soc_root_of_trust.md", "Lab 5: Root of Trust, Secure Boot, and Measured Boot on a Simulated SoC"),
+    ("lab6-dice-attestation", CHAPTERS_DIR / "12_lab6_dice_attestation.md", "Lab 6: DICE Attestation and Key Release on a Simulated SoC"),
     ("references",         CHAPTERS_DIR / "13_references.md",           "Confidential Computing Resources and References"),
 ]
 

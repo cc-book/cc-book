@@ -1,5 +1,5 @@
 ---
-description: "Hands-on confidential computing labs: attest an Azure SEV-SNP CVM, run CoCo without TEE hardware, use cococtl, deploy peer pods, and simulate a Root of Trust."
+description: "Hands-on confidential computing labs: SEV-SNP CVM attestation, CoCo with and without TEE hardware, cococtl, peer pods, and a simulated RoT with DICE."
 ---
 
 # Confidential Computing Hands-On Labs
@@ -7,10 +7,10 @@ description: "Hands-on confidential computing labs: attest an Azure SEV-SNP CVM,
 These hands-on confidential computing labs show how to deploy and attest
 confidential virtual machines and CNCF Confidential Containers. You will use
 Azure, Kubernetes, Trustee, cococtl, and peer pods in practical exercises that
-can be completed in order or independently. Lab 5 goes one level down, to the
-hardware Root of Trust that every TEE depends on, and needs nothing but a
-Linux machine with podman. It is a good place to start if you want to see the
-primitives before the platforms.
+can be completed in order or independently. Labs 5 and 6 go one level down, to the
+hardware Root of Trust and the attestation keys that every TEE depends on, and
+need nothing but a Linux machine with podman. They are a good place to start
+if you want to see the primitives before the platforms.
 
 | Lab | What you'll do | Hardware needed |
 |-----|---------------|-----------------|
@@ -19,6 +19,7 @@ primitives before the platforms.
 | [Lab 3: CoCo-fy a Workload with cococtl](12_lab3_cococtl.md) | Transform an existing Kubernetes app into a confidential workload with one command | Any Linux VM |
 | [Lab 4: CoCo on a Real CVM via Peer-Pods (BYOM)](12_lab4_byom.md) | Run a CoCo pod on a real Azure SEV-SNP CVM using cloud-api-adaptor's BYOM provider | Azure account |
 | [Lab 5: Root of Trust, Secure Boot, and Measured Boot on a Simulated SoC](12_lab5_soc_root_of_trust.md) | Boot a simulated RISC-V SoC, tamper with its firmware, and watch secure boot halt it and measured boot record it | Any Linux machine with podman |
+| [Lab 6: DICE Attestation and Key Release on a Simulated SoC](12_lab6_dice_attestation.md) | Give the simulated SoC a DICE identity, attest its firmware to a verifier, and release a secret only to the official firmware | Any Linux machine with podman |
 
 ## Component Versions
 
@@ -33,5 +34,5 @@ All labs in this chapter use the following pinned versions:
 | Kata Containers | 3.31.0 |
 | Trustee | v0.20.0 |
 | guest-components | v0.20.0 |
-| LiteX (Lab 5) | 2026.08 |
-| Lab 5 sources | [bpradipt/soc](https://github.com/bpradipt/soc/tree/v1.0) v1.0 |
+| LiteX (Labs 5 and 6) | 2026.08 |
+| Labs 5 and 6 sources | [bpradipt/soc](https://github.com/bpradipt/soc/tree/v1.0) v1.0 |

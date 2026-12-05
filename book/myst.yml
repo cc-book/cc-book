@@ -66,6 +66,8 @@ project:
           file: chapters/12_lab4_byom.md
         - title: "Lab 5: Root of Trust, Secure Boot, and Measured Boot on a Simulated SoC"
           file: chapters/12_lab5_soc_root_of_trust.md
+        - title: "Lab 6: DICE Attestation and Key Release on a Simulated SoC"
+          file: chapters/12_lab6_dice_attestation.md
     - title: Conclusion
       file: chapters/15_conclusion.md
     - title: Glossary

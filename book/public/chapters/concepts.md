@@ -28,6 +28,9 @@ explains each concept and how it contributes to protecting data in use.
 
 Example RoTs - AMD Secure Processor, Trusted Platform Module (TPM), Virtual Trusted Platform Module (vTPM), Device Identifier Composition Engine (DICE)
 
+[Lab 6](12_lab6_dice_attestation.md) builds a DICE boot ROM on a simulated chip
+and shows how it gives each firmware image its own attestation key.
+
 ---
 
 ## Trusted Platform Module (TPM) and vTPM
