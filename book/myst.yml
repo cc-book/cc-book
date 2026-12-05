@@ -73,6 +73,8 @@ project:
     - title: Confidential Computing Resources and References
       file: chapters/13_references.md
 site:
-  template: book-theme
+  # Pinned: "book-theme" resolves to the newest theme release, which can require a
+  # newer jupyter-book than uv.lock has and break CI. Bump with jupyter-book.
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
   options:
     style: custom.css
