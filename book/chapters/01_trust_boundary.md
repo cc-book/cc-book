@@ -183,5 +183,5 @@ Confidential Computing introduces **hardware-enforced TEE boundaries** where:
 The tenant trust boundary now extends *down to the hardware*, bypassing the hypervisor entirely. The following chapters explain the mechanisms that make this possible.
 
 :::{note}
-**Confidential Computing is not a silver bullet.** Researchers have demonstrated attacks that bypass CC protections, notably attacks requiring physical access to the hardware, such as rogue DRAM modules and memory-bus interposition. The CC threat model assumes the physical infrastructure is secure. These attacks are covered in [Known Attacks Against Confidential Computing](05a_known_attacks.md), once the building blocks needed to understand them are in place.
+**Confidential Computing is not a silver bullet.** Researchers have demonstrated attacks that bypass CC protections, notably attacks requiring physical access to the hardware, such as rogue DRAM modules and memory-bus interposition. The CC threat model assumes the physical infrastructure is secure. These attacks are covered in [Known Attacks Against Confidential Computing](05_1_known_attacks.md), once the building blocks needed to understand them are in place.
 :::

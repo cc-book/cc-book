@@ -33,13 +33,13 @@ project:
       file: chapters/04_building_blocks.md
       children:
         - title: Confidential Computing Security Concepts
-          file: chapters/04a_concepts.md
+          file: chapters/04_1_concepts.md
         - title: "TEE Technologies: AMD SEV-SNP, Intel TDX, and Intel SGX"
-          file: chapters/04b_tee_technologies.md
+          file: chapters/04_2_tee_technologies.md
         - title: Remote Attestation for Confidential Computing
           file: chapters/05_remote_attestation.md
         - title: Known Attacks Against Confidential Computing
-          file: chapters/05a_known_attacks.md
+          file: chapters/05_1_known_attacks.md
     - title: Three Pillars of Confidential Computing
       file: chapters/06_three_pillars.md
       children:
@@ -52,7 +52,7 @@ project:
     - title: "Trustee: Attestation and Secret Management"
       file: chapters/11_trustee.md
     - title: Confidential Computing for GPUs and Devices
-      file: chapters/11a_gpu_cc.md
+      file: chapters/11_1_gpu_cc.md
     - title: Confidential Computing Hands-On Labs
       file: chapters/12_labs.md
       children:
