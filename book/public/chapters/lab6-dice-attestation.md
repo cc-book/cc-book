@@ -20,7 +20,7 @@ The lab comes from the *SoC and Confidential Computing* blog series. The blog
 post [Proving What
 Runs](https://bpradipt.github.io/blogs/2026-11-19/cc-attestation) covers the
 design in more depth. The source is in the
-[`cc-attest-lab`](https://github.com/bpradipt/soc/tree/v1.0/cc-attest-lab)
+[`cc-attest-lab`](https://github.com/bpradipt/confidential-computing-soc-labs/tree/v1.0/cc-attest-lab)
 directory of the lab repository.
 
 ## Prerequisites
@@ -41,8 +41,8 @@ If you cloned the lab repository for Lab 5, reuse that clone and skip the
 `git clone` line.
 
 ```bash
-git clone --depth 1 --branch v1.0 https://github.com/bpradipt/soc.git
-cd soc/cc-attest-lab
+git clone --depth 1 --branch v1.0 https://github.com/bpradipt/confidential-computing-soc-labs.git
+cd confidential-computing-soc-labs/cc-attest-lab
 podman build -t cc-attest-lab .
 alias lab='podman run --rm -it -v "$PWD":/lab:Z -w /lab cc-attest-lab'
 ```

@@ -35,4 +35,4 @@ All labs in this chapter use the following pinned versions:
 | Trustee | v0.20.0 |
 | guest-components | v0.20.0 |
 | LiteX (Labs 5 and 6) | 2026.08 |
-| Labs 5 and 6 sources | [bpradipt/soc](https://github.com/bpradipt/soc/tree/v1.0) v1.0 |
+| Labs 5 and 6 sources | [bpradipt/confidential-computing-soc-labs](https://github.com/bpradipt/confidential-computing-soc-labs/tree/v1.0) v1.0 |

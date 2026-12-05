@@ -19,7 +19,7 @@ post [Foundations of Trust in System-on-Chip
 (SoC)](https://bpradipt.github.io/blogs/2026-11-17/soc-root-of-trust) explains
 the hardware in more depth, including a cycle-by-cycle waveform of the lock.
 The source is in the
-[`soc-rot-lab`](https://github.com/bpradipt/soc/tree/v1.0/soc-rot-lab)
+[`soc-rot-lab`](https://github.com/bpradipt/confidential-computing-soc-labs/tree/v1.0/soc-rot-lab)
 directory of the lab repository.
 
 ## Prerequisites
@@ -36,8 +36,8 @@ None. Everything runs locally.
 ## Step 1: Build the Toolchain Image
 
 ```bash
-git clone --depth 1 --branch v1.0 https://github.com/bpradipt/soc.git
-cd soc/soc-rot-lab
+git clone --depth 1 --branch v1.0 https://github.com/bpradipt/confidential-computing-soc-labs.git
+cd confidential-computing-soc-labs/soc-rot-lab
 podman build -t soc-rot-lab .
 alias lab='podman run --rm -it -v "$PWD":/lab:Z -w /lab soc-rot-lab'
 ```
