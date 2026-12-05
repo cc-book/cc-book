@@ -1,3 +1,7 @@
+---
+description: "Confidential Kubernetes clusters run worker and control-plane nodes as confidential VMs, shielding workloads, secrets and cluster state from the cloud operator."
+---
+
 # Confidential Kubernetes Clusters
 
 A **confidential Kubernetes cluster** uses **Confidential Virtual Machines

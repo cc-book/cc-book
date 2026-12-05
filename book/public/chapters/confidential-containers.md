@@ -1,3 +1,7 @@
+---
+description: "CNCF Confidential Containers (CoCo): how Kata Containers, confidential VMs, remote attestation and secret delivery protect Kubernetes pods and data in use."
+---
+
 # Confidential Containers (CoCo)
 
 Confidential Containers protect Kubernetes pods and their data in use by

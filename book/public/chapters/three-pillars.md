@@ -1,3 +1,7 @@
+---
+description: "The three deployment models of cloud-native confidential computing compared: confidential VMs, confidential containers, and confidential Kubernetes clusters."
+---
+
 # Three Pillars of Confidential Computing
 
 Confidential Computing in cloud-native environments is organized into three deployment tiers, each building on the previous one.

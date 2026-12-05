@@ -1,3 +1,7 @@
+---
+description: "Why running workloads in the cloud means trusting the hypervisor, host OS and admins, and how confidential computing moves the trust boundary down to hardware."
+---
+
 # The Trust Boundary Problem
 
 Running workloads on third-party infrastructure (eg. in public cloud) provides

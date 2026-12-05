@@ -10,8 +10,8 @@ CHAPTERS_DIR = BOOK_DIR / "chapters"
 SITE_URL = "https://cc-book.github.io/cc-book"
 
 # TOC in reading order — mostly matches myst.yml but intentionally diverges:
-# Conclusion, Glossary, and References are excluded because they contain no
-# substantive technical content needed by LLMs parsing the book.
+# Conclusion and Glossary are excluded because they contain no substantive
+# technical content needed by LLMs parsing the book.
 TOC = [
     ("intro",              BOOK_DIR / "intro.md",                       "Confidential Computing: A Practical Deep Dive"),
     ("trust-boundary",     CHAPTERS_DIR / "01_trust_boundary.md",       "The Trust Boundary Problem"),
@@ -38,8 +38,14 @@ TOC = [
 
 
 def extract_description(path: Path) -> str:
-    """Return the first non-empty non-heading paragraph from a markdown file."""
+    """Return the frontmatter description, else the first plain paragraph line."""
     text = path.read_text(encoding="utf-8")
+    fm = re.match(r"---\n(.*?)\n---\n", text, re.DOTALL)
+    if fm:
+        desc = re.search(r"^description:\s*(.+)$", fm.group(1), re.MULTILINE)
+        if desc:
+            return desc.group(1).strip().strip("\"'")
+        text = text[fm.end():]
     for line in text.splitlines():
         line = line.strip()
         if line and not line.startswith("#") and not line.startswith("```") \

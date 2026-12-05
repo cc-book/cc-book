@@ -1,3 +1,7 @@
+---
+description: "Confidential computing building blocks: Root of Trust, Trusted Computing Base (TCB), TEEs, measured boot and remote attestation, and how they fit together."
+---
+
 # Confidential Computing Building Blocks
 
 Confidential computing combines hardware and software building blocks to protect data in use: a Root of Trust, a minimal Trusted Computing Base (TCB), Trusted Execution Environments (TEEs), measured boot, and remote attestation.

@@ -1,3 +1,7 @@
+---
+description: "Glossary of confidential computing terms and acronyms, from TEE, TCB, CVM and DICE to KBS, RVPS, SEV-SNP and TDX, defined in one place."
+---
+
 # Glossary
 
 Acronyms and key terms used throughout this book, listed alphabetically.

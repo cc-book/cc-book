@@ -45,6 +45,10 @@ No prior knowledge of confidential computing or hardware security is assumed.
 
 ---
 
+---
+description: "Why running workloads in the cloud means trusting the hypervisor, host OS and admins, and how confidential computing moves the trust boundary down to hardware."
+---
+
 # The Trust Boundary Problem
 
 Running workloads on third-party infrastructure (eg. in public cloud) provides
@@ -221,6 +225,10 @@ The tenant trust boundary now extends *down to the hardware*, bypassing the hype
 
 ---
 
+---
+description: "What confidential computing is: protecting data in use, not just at rest and in transit, with hardware TEEs, memory encryption and remote attestation."
+---
+
 # What is Confidential Computing?
 
 Before getting to confidential computing, we must understand data security challenges and solutions.
@@ -317,6 +325,10 @@ CC does **not** protect against vulnerabilities *within* your own application co
 
 ---
 
+---
+description: "Confidential computing use cases: confidential AI, privacy-preserving data collaboration, secure cloud migration, regulated workloads, and blockchain and Web3."
+---
+
 # Confidential Computing Use Cases
 
 Confidential computing is most useful when sensitive data or code must be processed on infrastructure that the workload owner does not fully trust. Common use cases include confidential AI, privacy-preserving data collaboration, secure cloud migration, regulated workloads, and protected blockchain or Web3 services.
@@ -402,6 +414,10 @@ This enables a clean separation that was previously impossible:
 
 ---
 
+---
+description: "Confidential computing building blocks: Root of Trust, Trusted Computing Base (TCB), TEEs, measured boot and remote attestation, and how they fit together."
+---
+
 # Confidential Computing Building Blocks
 
 Confidential computing combines hardware and software building blocks to protect data in use: a Root of Trust, a minimal Trusted Computing Base (TCB), Trusted Execution Environments (TEEs), measured boot, and remote attestation.
@@ -415,6 +431,10 @@ This section covers four areas:
 - **Known Attacks** — demonstrated attacks against CC protections, and what they mean for the threat model
 
 
+---
+
+---
+description: "Root of Trust, Trusted Computing Base, and secure, trusted and measured boot explained: the security concepts that confidential computing is built on."
 ---
 
 # Confidential Computing Security Concepts
@@ -599,6 +619,10 @@ placement affect what remains in the TCB.
 
 ---
 
+---
+description: "AMD SEV-SNP vs Intel TDX vs Intel SGX: how each TEE implements memory isolation, measured boot, TCB versions, certificate chains and remote attestation."
+---
+
 # TEE Technologies: AMD SEV-SNP, Intel TDX, and Intel SGX
 
 This chapter compares the major Trusted Execution Environment (TEE) technologies — AMD SEV-SNP, Intel TDX, and Intel SGX,
@@ -766,6 +790,10 @@ Beyond AMD and Intel on x86, VM-based TEEs exist or are emerging on every major 
 **IBM Secure Execution (SE)** protects KVM guests on IBM Z and LinuxONE using a firmware **ultravisor**. Its trust model differs from SNP/TDX in an instructive way: the guest image is *encrypted at build time* against a host-specific public key, so trust is established by image preparation rather than by comparing runtime measurements, though SE also supports attestation and is integrated with CoCo and Trustee. IBM Power offers a similar capability, the **Protected Execution Facility (PEF)**.
 
 
+---
+
+---
+description: "How remote attestation works for confidential computing: evidence, reference values, IETF RATS roles, and the background-check and passport models."
 ---
 
 # Remote Attestation for Confidential Computing
@@ -975,6 +1003,10 @@ these policies live in Trustee.
 
 ---
 
+---
+description: "Known physical attacks on confidential computing, BadRAM (CVE-2024-21944) and TEE.Fail DDR5 bus interposition, and what they mean for the TEE threat model."
+---
+
 # Known Attacks Against Confidential Computing
 
 Confidential Computing is not a silver bullet. Researchers have demonstrated attacks that bypass CC protections — particularly those requiring physical access to hardware. Now that the building blocks are in place (TEE hardware, measured boot, certificate chains, and remote attestation), you have the vocabulary to understand how these attacks work and what they mean for the threat model. Understanding them is important for setting accurate expectations.
@@ -1049,6 +1081,10 @@ It's important to keep in mind that CC threat model still relies on the assumpti
 ```
 
 
+---
+
+---
+description: "The three deployment models of cloud-native confidential computing compared: confidential VMs, confidential containers, and confidential Kubernetes clusters."
 ---
 
 # Three Pillars of Confidential Computing
@@ -1128,6 +1164,10 @@ For most organizations starting with Confidential Computing, **Pillar 2 (Confide
 :::
 
 
+---
+
+---
+description: "Confidential virtual machines (CVMs): how a VM runs inside a hardware TEE, shielded from the hypervisor and host, with applications running unmodified."
 ---
 
 # Confidential Virtual Machine (CVM)
@@ -1325,6 +1365,10 @@ CVMs are **Pillar 1** of the Confidential Computing stack. The CNCF Confidential
 The chapters that follow cover how CoCo build on this foundation.
 
 
+---
+
+---
+description: "CNCF Confidential Containers (CoCo): how Kata Containers, confidential VMs, remote attestation and secret delivery protect Kubernetes pods and data in use."
 ---
 
 # Confidential Containers (CoCo)
@@ -1525,6 +1569,10 @@ For container image layers and ephemeral writes, a **LUKS-encrypted disk** uses 
 
 ---
 
+---
+description: "Confidential Kubernetes clusters run worker and control-plane nodes as confidential VMs, shielding workloads, secrets and cluster state from the cloud operator."
+---
+
 # Confidential Kubernetes Clusters
 
 A **confidential Kubernetes cluster** uses **Confidential Virtual Machines
@@ -1633,6 +1681,10 @@ All nodes, including control plane nodes run inside CVMs.
 ---
 
 
+---
+
+---
+description: "Trustee, the CNCF Confidential Containers attestation and key broker: how KBS, the Attestation Service and RVPS verify TEE evidence and release secrets."
 ---
 
 # Trustee: Remote Attestation and Secret Management
@@ -1747,6 +1799,10 @@ A **sealed secret** is a Kubernetes Secret whose value is encrypted and can only
 
 ---
 
+---
+description: "Confidential computing for GPUs and accelerators: extending the TEE boundary to devices with SPDM and TDISP, GPU attestation, and protecting AI models and data."
+---
+
 # Confidential Computing for GPUs and Devices
 
 The use cases that drive Confidential Computing adoption today, such as model training, inference, and confidential AI services, run on GPUs. But everything covered so far protects *CPU* memory: a CVM with an attached GPU still hands its data to a device that sits outside the TEE boundary, with model weights and training data crossing the PCIe bus and residing in GPU memory in plaintext. This chapter covers how the TEE boundary is being extended to accelerators.
@@ -1807,6 +1863,10 @@ GPU CC modes, driver support, and attestation tooling are evolving quickly. Chec
 
 ---
 
+---
+description: "Hands-on confidential computing labs: attest an Azure SEV-SNP CVM, run Confidential Containers without TEE hardware, use cococtl, and deploy peer pods."
+---
+
 # Confidential Computing Hands-On Labs
 
 These hands-on confidential computing labs show how to deploy and attest
@@ -1836,6 +1896,10 @@ All labs in this chapter use the following pinned versions:
 | guest-components | v0.20.0 |
 
 
+---
+
+---
+description: "Lab: provision an Azure SEV-SNP confidential VM and a Trustee server, run hardware remote attestation end to end, and retrieve a secret from KBS."
 ---
 
 # Lab 1: CVM Attestation on Azure
@@ -2221,6 +2285,10 @@ az group show --name cvm-lab 2>/dev/null && echo "Still deleting..." || echo "De
 
 ---
 
+---
+description: "Lab: run the full CNCF Confidential Containers stack on any Linux VM with no TEE, using the sample verifier, guest-pulled images and KBS secret delivery."
+---
+
 # Lab 2: CoCo Without Confidential Hardware
 
 This lab runs the full Confidential Containers stack on any Linux VM — no TEE required. A **sample verifier** replaces hardware attestation, letting you exercise VM isolation, guest-pull images, and secret delivery from KBS.
@@ -2465,6 +2533,10 @@ az group show --name coco-lab 2>/dev/null && echo "Still deleting..." || echo "D
 
 ---
 
+---
+description: "Lab: CoCo-fy an existing Kubernetes workload with cococtl (kubectl coco): runtime class, sealed secrets, initdata and KBS setup from a single command."
+---
+
 # Lab 3: CoCo-fy a Workload with cococtl
 
 `cococtl` (`kubectl coco`) automates the steps from Lab 2: it sets the runtime class, converts Kubernetes Secrets to sealed secrets, generates the initdata annotation (which configures the KBS URL and OPA policy for the Kata VM), and populates KBS — all from a single command.
@@ -2653,6 +2725,10 @@ az group show --name coco-lab 2>/dev/null && echo "Still deleting..." || echo "D
 ```
 
 
+---
+
+---
+description: "Lab: run a Confidential Containers pod on a real Azure SEV-SNP CVM through peer pods, using the cloud-api-adaptor BYOM (Bring Your Own Machine) provider."
 ---
 
 # Lab 4: CoCo on a Real CVM via Peer-Pods (BYOM)
@@ -3026,6 +3102,10 @@ az group show --name byom-lab 2>/dev/null && echo "Still deleting..." || echo "D
 ```
 
 
+---
+
+---
+description: "Curated confidential computing references: standards, research papers, documentation and open-source projects on TEEs, attestation, CVMs and CoCo."
 ---
 
 # Confidential Computing Resources and References

@@ -1,3 +1,7 @@
+---
+description: "What confidential computing is: protecting data in use, not just at rest and in transit, with hardware TEEs, memory encryption and remote attestation."
+---
+
 # What is Confidential Computing?
 
 Before getting to confidential computing, we must understand data security challenges and solutions.

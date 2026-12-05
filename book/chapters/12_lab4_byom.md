@@ -1,3 +1,7 @@
+---
+description: "Lab: run a Confidential Containers pod on a real Azure SEV-SNP CVM through peer pods, using the cloud-api-adaptor BYOM (Bring Your Own Machine) provider."
+---
+
 # Lab 4: CoCo on a Real CVM via Peer-Pods (BYOM)
 
 This lab runs a Kubernetes cluster on a standard VM and connects it to an Azure Confidential VM as a **peer pod**. Workload containers execute inside the hardware-backed SEV-SNP CVM, not on the K8s node. The BYOM (**Bring Your Own Machine**) provider of cloud-api-adaptor (CAA) manages the pre-existing CVM pool and delivers pod configuration to the CVM via SFTP.

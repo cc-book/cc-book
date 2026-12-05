@@ -1,3 +1,7 @@
+---
+description: "Recap of the confidential computing deep dive: why data in use needs protection, how TEEs and attestation work, and choosing CVMs, CoCo or confidential clusters."
+---
+
 # Conclusion
 
 ## What We Covered

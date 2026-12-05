@@ -1,3 +1,7 @@
+---
+description: "Curated confidential computing references: standards, research papers, documentation and open-source projects on TEEs, attestation, CVMs and CoCo."
+---
+
 # Confidential Computing Resources and References
 
 Use this curated collection of confidential computing standards, research

@@ -1,3 +1,7 @@
+---
+description: "Known physical attacks on confidential computing, BadRAM (CVE-2024-21944) and TEE.Fail DDR5 bus interposition, and what they mean for the TEE threat model."
+---
+
 # Known Attacks Against Confidential Computing
 
 Confidential Computing is not a silver bullet. Researchers have demonstrated attacks that bypass CC protections — particularly those requiring physical access to hardware. Now that the building blocks are in place (TEE hardware, measured boot, certificate chains, and remote attestation), you have the vocabulary to understand how these attacks work and what they mean for the threat model. Understanding them is important for setting accurate expectations.

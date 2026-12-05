@@ -1,3 +1,7 @@
+---
+description: "Confidential computing use cases: confidential AI, privacy-preserving data collaboration, secure cloud migration, regulated workloads, and blockchain and Web3."
+---
+
 # Confidential Computing Use Cases
 
 Confidential computing is most useful when sensitive data or code must be processed on infrastructure that the workload owner does not fully trust. Common use cases include confidential AI, privacy-preserving data collaboration, secure cloud migration, regulated workloads, and protected blockchain or Web3 services.

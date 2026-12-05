@@ -1,3 +1,7 @@
+---
+description: "Confidential computing for GPUs and accelerators: extending the TEE boundary to devices with SPDM and TDISP, GPU attestation, and protecting AI models and data."
+---
+
 # Confidential Computing for GPUs and Devices
 
 The use cases that drive Confidential Computing adoption today, such as model training, inference, and confidential AI services, run on GPUs. But everything covered so far protects *CPU* memory: a CVM with an attached GPU still hands its data to a device that sits outside the TEE boundary, with model weights and training data crossing the PCIe bus and residing in GPU memory in plaintext. This chapter covers how the TEE boundary is being extended to accelerators.

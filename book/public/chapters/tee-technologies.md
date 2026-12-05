@@ -1,3 +1,7 @@
+---
+description: "AMD SEV-SNP vs Intel TDX vs Intel SGX: how each TEE implements memory isolation, measured boot, TCB versions, certificate chains and remote attestation."
+---
+
 # TEE Technologies: AMD SEV-SNP, Intel TDX, and Intel SGX
 
 This chapter compares the major Trusted Execution Environment (TEE) technologies — AMD SEV-SNP, Intel TDX, and Intel SGX,

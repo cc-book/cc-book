@@ -1,3 +1,7 @@
+---
+description: "Root of Trust, Trusted Computing Base, and secure, trusted and measured boot explained: the security concepts that confidential computing is built on."
+---
+
 # Confidential Computing Security Concepts
 
 The security model behind confidential computing depends on several connected

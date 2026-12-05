@@ -1,3 +1,7 @@
+---
+description: "How remote attestation works for confidential computing: evidence, reference values, IETF RATS roles, and the background-check and passport models."
+---
+
 # Remote Attestation for Confidential Computing
 
 **Remote attestation** lets a workload owner cryptographically verify that an

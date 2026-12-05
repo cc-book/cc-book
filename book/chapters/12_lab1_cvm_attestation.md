@@ -1,3 +1,7 @@
+---
+description: "Lab: provision an Azure SEV-SNP confidential VM and a Trustee server, run hardware remote attestation end to end, and retrieve a secret from KBS."
+---
+
 # Lab 1: CVM Attestation on Azure
 
 This lab demonstrates the core attestation loop on a real Confidential VM. You will provision two Azure VMs — a standard Ubuntu VM hosting Trustee (KBS) and a hardware-backed Confidential VM running the guest-components stack — then retrieve a secret from Trustee via hardware attestation. This is the same flow described conceptually in the [Confidential Virtual Machines](07_confidential_vms.md) and [Trustee](11_trustee.md) chapters.

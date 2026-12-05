@@ -1,3 +1,7 @@
+---
+description: "Trustee, the CNCF Confidential Containers attestation and key broker: how KBS, the Attestation Service and RVPS verify TEE evidence and release secrets."
+---
+
 # Trustee: Remote Attestation and Secret Management
 
 [Trustee](https://github.com/confidential-containers/trustee) is the CNCF

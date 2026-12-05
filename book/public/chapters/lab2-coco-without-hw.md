@@ -1,3 +1,7 @@
+---
+description: "Lab: run the full CNCF Confidential Containers stack on any Linux VM with no TEE, using the sample verifier, guest-pulled images and KBS secret delivery."
+---
+
 # Lab 2: CoCo Without Confidential Hardware
 
 This lab runs the full Confidential Containers stack on any Linux VM — no TEE required. A **sample verifier** replaces hardware attestation, letting you exercise VM isolation, guest-pull images, and secret delivery from KBS.

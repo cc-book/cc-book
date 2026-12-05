@@ -1,3 +1,7 @@
+---
+description: "Lab: CoCo-fy an existing Kubernetes workload with cococtl (kubectl coco): runtime class, sealed secrets, initdata and KBS setup from a single command."
+---
+
 # Lab 3: CoCo-fy a Workload with cococtl
 
 `cococtl` (`kubectl coco`) automates the steps from Lab 2: it sets the runtime class, converts Kubernetes Secrets to sealed secrets, generates the initdata annotation (which configures the KBS URL and OPA policy for the Kata VM), and populates KBS — all from a single command.

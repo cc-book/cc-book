@@ -1,3 +1,7 @@
+---
+description: "Confidential virtual machines (CVMs): how a VM runs inside a hardware TEE, shielded from the hypervisor and host, with applications running unmodified."
+---
+
 # Confidential Virtual Machine (CVM)
 
 A **Confidential Virtual Machine (CVM)** is a virtual machine that runs inside a hardware Trusted Execution Environment (TEE), protecting the guest's memory and execution from inspection or tampering by the hypervisor, host OS, and other privileged software.

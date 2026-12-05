@@ -1,3 +1,7 @@
+---
+description: "Hands-on confidential computing labs: attest an Azure SEV-SNP CVM, run Confidential Containers without TEE hardware, use cococtl, and deploy peer pods."
+---
+
 # Confidential Computing Hands-On Labs
 
 These hands-on confidential computing labs show how to deploy and attest
